@@ -23,10 +23,89 @@
         img.zoom:hover {
             transform: scale(1.5);
         }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      #cabecera {
+        background-color: #0b0b0b;
+        /* Fondo oscuro elegante */
+        display: flex;
+        justify-content: space-between;
+        /* Marca a la izquierda, botones a la derecha */
+        align-items: center;
+        /* Todo alineado al centro */
+        padding: 15px 40px;
+      }
+      /* Contenedor de imagen + H1 */
+      .marca {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        /* Espacio entre el logo y el título */
+      }
+      .marca img {
+        width: 70px;
+        /* Ajusta el tamaño del logo */
+        height: 70px;
+        object-fit: cover;
+        border-radius: 0%;
+      }
+      .marca h1 {
+        color: #f4e8c1;
+        font-family: 'Georgia', serif;
+        font-size: 1.6rem;
+      }
+      /* Lista en horizontal sin puntos */
+      #cabecera ul {
+        list-style: none;
+        display: flex;
+        gap: 15px;
+        /* Separación entre botones */
+      }
+      /* Estilo de botones para los enlaces */
+      #cabecera ul li a {
+        display: inline-block;
+        text-decoration: none;
+        background-color: #f4e8c1;
+        color: #2c1e16;
+        font-family: Arial, sans-serif;
+        font-weight: bold;
+        font-size: 0.9rem;
+        padding: 10px 18px;
+        border-radius: 5px;
+        transition: all 0.1s ease;
+      }
+      /* Efecto al pasar el ratón o estar activo */
+      #cabecera ul li a:hover,
+      #cabecera ul li a.activo {
+        background-color: #c5a86a;
+        color: #ffffff;
+      }
+      .h1-inf {
+        margin-top: 3px;
+      }
     </style>
 </head>
 <body>
-    <h1><em><i>INFORMACIÓN DEL RESTAURANTE</i></em></h1>
+    <header id="cabecera">
+        <div class="marca">
+            <img src="imagenLogo.png" alt="Logo Mil Delicias">
+            <h1>Restaurante Mil Delicias</h1>
+        </div>
+    <nav>
+        <ul>
+            <li><a href="#menu">Nuestro Menú</a></li>
+            <li><a href="reservas.html">Reservas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="sobre_mi.html">Sobre mí</a></li>
+            <li><a href="terminos.html">Términos</a></li>
+        </ul>
+    </nav>
+
+    </header>
+    <h1 class="h1-inf"><em><i>INFORMACIÓN DEL RESTAURANTE</i></em></h1>
 <div style="border: 2px solid #2563eb; padding: 16px; border-radius: 8px; background-color: #afb0b1;">
     <fieldset>
         <legend><b><em><i>¿ QUÉ SOMOS ?</i></em></b></legend>
