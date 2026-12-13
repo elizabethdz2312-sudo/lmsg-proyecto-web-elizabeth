@@ -1,5 +1,5 @@
 body {
-  background-image: url('imagen1.png');
+  background-image: url('C:\Users\eliza\Dropbox\DAW1\lenguaje de marcas\lmsg-proyecto-web-elizabeth\img\imagen1.png');
   background-size: cover;
   background-repeat: no-repeat;
    backdrop-filter: blur(4px);
@@ -14,7 +14,7 @@ body {
     box-sizing: border-box;
 }
 #cabecera {
-    background-color: #0b0b0b; /* Fondo oscuro elegante */
+    background-color: #0b0b0b; /* Fondo oscuro  */
     display: flex;
     justify-content: space-between; /* Marca a la izquierda, botones a la derecha */
     align-items: center;            /* Todo alineado  al centro */
