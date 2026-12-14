@@ -29,19 +29,47 @@
 
     <form action="registroDatos.html" method="post" class="formulario">
 
-        <label for="contrasena">Contraseña:</label>
+        <label for="contrasena">Contraseña :</label>
         <input type="password" id="contrasena" name="contrasena"  placeholder="********" required>  
 
-        <label for="contrasena">Rpetir contraseña:</label>
+        <label for="contrasena">Rpetir contraseña :</label>
         <input type="password" id="contrasena" name="contrasena"  placeholder="********" required>  
 
-        <label for="fecha">Fecha de registro:</label>
+        <label for="fecha">Fecha de registro :</label>
         <input id="fecha" name="fecha" type="date" min="2025-01-01" /> 
 
-        <label for="Cantidad">Cantidad:</label>
+        <label for="Cantidad">Veces registradas :</label>
         <input type="number" min="1" max="10" step="1">
 
+        <label for="usuario">Nombre de usuario :</label>
+        <input type="name"  min="4" max="20" id="name" name="usuario"  placeholder="usuario123" required>  
 
+        <label for="codigo">Código cliente (9 dígitos) :</label>
+        <input type="number" min="1" placeholder="123456789" required>
+
+        <label for="promo">Código promoción :</label>
+        <input type="text" id="promo" name="promo"  placeholder="PROMO2026" disabled>  
+
+        <label for="restaurante">Restaurante (solo lectura) :</label>
+        <input type="text" id="restaurante" placeholder="Restaurante Mil Delicias" disabled readonly>
+
+        <label for="mes_reservas">Mes de reserva :</label>
+        <select name="mes">
+            <option value="1">Enero</option>
+            <option value="2">Febrero</option>
+            <option value="3">Marzo</option>
+            <option value="4">Abril</option>
+            <option value="5">Mayo</option>
+            <option value="6">Junio</option>
+            <option value="7">Julio</option>
+            <option value="8">Agosto</option>
+            <option value="9">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+            </optgroup>
+
+        </select>
     </form>
     </div>
     </body>
