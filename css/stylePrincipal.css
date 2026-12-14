@@ -1,9 +1,9 @@
 body {
-  background-image: url('C:/Users/eliza/Dropbox/DAW1/lenguaje de marcas/lmsg-proyecto-web-elizabeth/img/imagen1.png');
-  background-size: cover;
-  background-repeat: no-repeat;
-   backdrop-filter: blur(4px);
-   width: 100%;
+    background-image: url("C:\Users\eliza\Dropbox\DAW1\lenguaje de marcas\lmsg-proyecto-web-elizabeth\img\Restaurante_MilDelicias.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(4px);
+    width: 100%;
     height: 100%;
     position: fixed;
 }

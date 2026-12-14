@@ -1,68 +1,76 @@
-        body {
-           background-color: rgb(180, 192, 188);
-        }
-        .h2-1 {
-          text-align: center;
-          margin-top: 4%;
+/* Color de fondo general de la página (tono gris verdoso suave) */
+body {
+  background-color: rgb(180, 192, 188);
+}
 
-        }
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      #cabecera {
-        background-color: #0b0b0b;
-        /* Fondo oscuro elegante */
-        display: flex;
-        justify-content: space-between;
-        /* Marca a la izquierda, botones a la derecha */
-        align-items: center;
-        /* Todo alineado al centro */
-        padding: 15px 40px;
-      }
-      /* Contenedor de imagen + H1 */
-      .marca {
-        display: flex;
-        align-items: center;
-        gap: 15px;
-        /* Espacio entre el logo y el título */
-      }
-      .marca img {
-        width: 70px;
-        /* Ajusta el tamaño del logo */
-        height: 70px;
-        object-fit: cover;
-        border-radius: 0%;
-      }
-      .marca h1 {
-        color: #f4e8c1;
-        font-family: 'Georgia', serif;
-        font-size: 1.6rem;
-      }
-      /* Lista en horizontal sin puntos */
-      #cabecera ul {
-        list-style: none;
-        display: flex;
-        gap: 15px;
-        /* Separación entre botones */
-      }
-      /* Estilo de botones para los enlaces */
-      #cabecera ul li a {
-        display: inline-block;
-        text-decoration: none;
-        background-color: #f4e8c1;
-        color: #2c1e16;
-        font-family: Arial, sans-serif;
-        font-weight: bold;
-        font-size: 0.9rem;
-        padding: 10px 18px;
-        border-radius: 5px;
-        transition: all 0.1s ease;
-      }
-      /* Efecto al pasar el ratón o estar activo */
-      #cabecera ul li a:hover,
-      #cabecera ul li a.activo {
-        background-color: #c5a86a;
-        color: #ffffff;
-      }
+/* Centra el subtítulo principal y le da espacio superior */
+.h2-1 {
+  text-align: center;
+  margin-top: 4%;
+}
+
+/* Reset básico: elimina márgenes/rellenos por defecto y controla el modelo de caja */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Barra de navegación superior */
+#cabecera {
+  background-color: #0b0b0b; /* Fondo oscuro elegante */
+  display: flex; /* Activa Flexbox para alinear elementos en fila */
+  justify-content: space-between; /* Marca a la izquierda, botones a la derecha */
+  align-items: center; /* Todo alineado verticalmente al centro */
+  padding: 15px 40px; /* Espaciado interno superior/inferior y lateral */
+}
+
+/* Contenedor de imagen del logo + título H1 */
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 15px; /* Espacio entre el logo y el título */
+}
+
+/* Estilo de la imagen del logotipo */
+.marca img {
+  width: 70px; /* Ancho fijo del logo */
+  height: 70px; /* Alto fijo del logo */
+  object-fit: cover; /* Recorta la imagen sin deformarla */
+  border-radius: 0%; /* Esquinas rectas */
+}
+
+/* Título principal de la marca en la cabecera */
+.marca h1 {
+  color: #f4e8c1; /* Color crema/dorado claro */
+  font-family: 'Georgia', serif; /* Tipografía clásica con serifa */
+  font-size: 1.6rem;
+}
+
+/* Lista de enlaces de navegación en horizontal sin viñetas */
+#cabecera ul {
+  list-style: none;
+  display: flex;
+  gap: 15px; /* Separación entre botones */
+}
+
+/* Estilo de botones para los enlaces del menú */
+#cabecera ul li a {
+  display: inline-block;
+  text-decoration: none; /* Quita el subrayado de enlace */
+  background-color: #f4e8c1; /* Fondo crema */
+  color: #2c1e16; /* Texto marrón oscuro */
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 10px 18px;
+  border-radius: 5px; /* Bordes ligeramente redondeados */
+  transition: all 0.1s ease; /* Transición rápida al interactuar */
+}
+
+/* Efecto al pasar el ratón (hover) o en la página activa */
+#cabecera ul li a:hover,
+#cabecera ul li a.activo {
+  background-color: #c5a86a; /* Cambia a tono dorado más oscuro */
+  color: #ffffff; /* Texto en blanco */
+}
