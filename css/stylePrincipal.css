@@ -1,5 +1,5 @@
 body {
-    background-image: url("..\img\Restaurante_MilDelicias.png");
+    background-image: url("../img/Restaurante_MilDelicias.png");
     background-size: cover;
     background-repeat: no-repeat;
     backdrop-filter: blur(4px);
@@ -76,5 +76,4 @@ body {
 
 .P1 {
     text-align: center;
-  
 }
