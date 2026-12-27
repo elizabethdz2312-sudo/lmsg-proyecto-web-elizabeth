@@ -132,3 +132,12 @@ body {
 .formulario input {
     padding: 8px;
 }
+
+input,
+select {
+    width: 100%;        /* o el mismo ancho fijo que uses en tus inputs, ej. 420px */
+    box-sizing: border-box;
+    padding: 10px 12px;
+    border: 1px solid #666;
+    font-size: 1rem;
+}

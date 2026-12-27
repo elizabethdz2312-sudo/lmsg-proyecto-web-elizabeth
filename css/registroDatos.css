@@ -1,11 +1,17 @@
 
-            body {
-                background-color: rgb(131, 163, 152);
-            }
-            .p-eh1 {
-                text-align: center;
-            }
-            * {
+body {
+    background-color: rgb(212, 183, 151);
+}
+.p-eh1 {
+    text-align: center;
+    margin-top: 350px; /* Opcional: para separarlo un poco de la cabecera */
+    text-decoration:underline;
+}
+.p-h3 {
+    margin-top: 7px;
+    text-align: center;
+}
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -65,3 +71,4 @@
     background-color: #c5a86a;
     color: #ffffff;
 }
+

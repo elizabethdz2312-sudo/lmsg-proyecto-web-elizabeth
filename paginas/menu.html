@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Menú - Restaurante Mil Delicias</title>
+    <link rel="stylesheet" href="../css/menu.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="../img/imagenLogo.png">
+</head>
+<body>
+    <header id="cabecera">
+        <div class="marca">
+            <img src="../img/imagenLogo.png" alt="Logo Mil Delicias">
+            <h1>Restaurante Mil Delicias</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="menu.html" class="activo">Nuestro Menú</a></li>
+                <li><a href="reservas.html">Reservas</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="sobre_mi.html">Sobre mí</a></li>
+                <li><a href="terminos.html">Términos</a></li>
+                <li><a href="index.html">Principal</a></li>
+                <li><a href="registro.html">Registro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="fondo-menu">
+        <section class="tarjeta-menu">
+            <h2>NUESTRO MENÚ</h2>
+            <p class="subtitulo">Sabores auténticos de nuestra tierra, preparados al momento con ingredientes frescos</p>
+
+            <!-- Enlaces rápidos a secciones -->
+            <div class="filtros-menu">
+                <a href="#entradas" class="btn-filtro">Entradas</a>
+                <a href="#principales" class="btn-filtro activo">Platos Principales</a>
+                <a href="#especialidades" class="btn-filtro">Especialidades</a>
+                <a href="#bebidas" class="btn-filtro">Bebidas</a>
+            </div>
+
+            <!-- Cuadrícula de 3 columnas -->
+            <div class="grid-categorias">
+                <!-- Columna 1: Entradas -->
+                <div class="columna-categoria" id="entradas">
+                    <h3>ENTRADAS</h3>
+
+                    <article class="plato">
+                        <img src="../img/empanadas.jpg" alt="Empanadas Doradas">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Empanadas Doradas (3 uds.)</h4>
+                                <span class="precio">7,50 €</span>
+                            </div>
+                            <p>Crujientes empanadas rellenas de carne, pollo y queso con ají criollo.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato">
+                        <img src="../img/ceviche.jpg" alt="Ceviche Tradicional">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Ceviche Tradicional</h4>
+                                <span class="precio">14,50 €</span>
+                            </div>
+                            <span class="etiqueta">[Sin Gluten]</span>
+                            <p>Pescado blanco marinado en lima, cebolla morada, cilantro, maíz y camote.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato">
+                        <img src="../img/patacones.jpg" alt="Patacones con Queso">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Patacones con Queso y Hogao</h4>
+                                <span class="precio">6,80 €</span>
+                            </div>
+                            <p>Plátano verde frito con queso fresco y salsa casera de tomate y cebolla.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Columna 2: Platos Principales -->
+                <div class="columna-categoria" id="principales">
+                    <h3>PLATOS PRINCIPALES</h3>
+
+                    <article class="plato">
+                        <img src="../img/encebollado.jpg" alt="Encebollado Especial">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Encebollado Especial</h4>
+                                <span class="precio">13,20 €</span>
+                            </div>
+                            <span class="etiqueta">[Recomendado]</span>
+                            <p>Caldo de atún fresco con yuca, cebolla encurtida, cilantro y chifles.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato">
+                        <img src="../img/tacos.jpg" alt="Tacos al Pastor">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Tacos al Pastor (3 uds.)</h4>
+                                <span class="precio">11,50 €</span>
+                            </div>
+                            <p>Tortillas de maíz con carne de cerdo marinada, piña asada, cebolla y cilantro.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato">
+                        <img src="../img/asado.jpg" alt="Asado a la Parrilla">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Asado a la Parrilla</h4>
+                                <span class="precio">17,90 €</span>
+                            </div>
+                            <p>Corte de carne a la brasa con patatas rústicas, chimichurri y vegetales asados.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Columna 3: Especialidades y Bebidas -->
+                <div class="columna-categoria" id="especialidades">
+                    <h3>ESPECIALIDADES Y BEBIDAS</h3>
+
+                    <article class="plato">
+                        <img src="../img/pabellon.jpg" alt="Pabellón Criollo">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Pabellón Criollo</h4>
+                                <span class="precio">14,80 €</span>
+                            </div>
+                            <p>Carne desmechada, arroz, frijoles negros, plátano maduro frito y arepitas.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato">
+                        <img src="../img/bandeja.jpg" alt="Bandeja Paisa">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Bandeja Paisa</h4>
+                                <span class="precio">16,50 €</span>
+                            </div>
+                            <p>Carne, chicharrón crujiente, arroz, huevo frito, frijoles, arepa y aguacate.</p>
+                        </div>
+                    </article>
+
+                    <article class="plato" id="bebidas">
+                        <img src="../img/bebidas.jpg" alt="Colada Morada y Chicha de Jora">
+                        <div class="info-plato">
+                            <div class="cabecera-plato">
+                                <h4>Colada Morada / Chicha de Jora</h4>
+                                <span class="precio">3,50 €</span>
+                            </div>
+                            <p>Bebidas tradicionales preparadas artesanalmente en casa.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <p class="nota-alergenos">* Opciones vegetarianas, veganas y sin gluten disponibles. Consulta al personal por alérgenos.</p>
+
+            <div class="pie-menu">
+                <a href="reservas.html" class="btn-reserva">HACER RESERVA ONLINE</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

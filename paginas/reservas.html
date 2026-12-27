@@ -25,38 +25,48 @@
     </header>
 
     <div class="container">  
-        <h1  class="h1-container" style="color: rgb(50, 84, 33);">Reservas</h1> 
-        <p class="p1" style="color: black;"><i>Únete a nuestra familia gastronómica</i></p>
+        <h1  class="h1-container" style="color: rgb(50, 84, 33);">RESERVA TU  MESA</h1> 
+        <p class="p1" style="color: black;"><i>Disfruta de una experiencia única en Mil Delicias</i></p>
 
-    <form action="registroDatos.html" method="post" class="formulario">
+    <form action="confirmación_reserva.html" method="post" class="formulario">
 
-        <label for="contrasena">Contraseña :</label>
-        <input type="password" id="contrasena" name="contrasena"  placeholder="********" required>  
+        <label for="Nombre">Nombre completo :</label>
+        <input type="name" id="name" name="name"  placeholder="Ej: Vanesa Castaño" required>  
 
-        <label for="contrasena">Rpetir contraseña :</label>
-        <input type="password" id="contrasena" name="contrasena"  placeholder="********" required>  
+        <label for="telefono">Teléfono :</label>
+        <input type="telephone" id="telefono" name="telefono"  placeholder="+54 099 123 4567" required>  
 
-        <label for="fecha">Fecha de registro :</label>
+        <label for="fecha">Fecha :</label>
         <input id="fecha" name="fecha" type="date" min="2025-01-01" /> 
 
-        <label for="Cantidad">Veces registradas :</label>
-        <input type="number" min="1" max="10" step="1">
+        <label for="Cantidad">Comensales :</label>
+        <input type="number" min="1" max="30" step="1">
 
-        <label for="usuario">Nombre de usuario :</label>
-        <input type="name"  min="4" max="20" id="name" name="usuario"  placeholder="usuario123" required>  
+        <label for="zona">Zona preferida:</label>
+        <select id="zona" name="zona">
+            <option value="" selected disabled>Selecciona una zona</option>
+            <option value="comedor-principal">Comedor Principal</option>
+            <option value="terraza">Terraza</option>
+            <option value="barra">Barra</option>
+            <option value="salon-privado">Salón Privado</option>
+        </select>
 
-        <label for="codigo">Código cliente (9 dígitos) :</label>
-        <input type="number" min="1" placeholder="123456789" required>
+        <label for="hora">Hora:</label>
+        <select id="hora" name="hora">
+            <option value="" selected disabled>Selecciona una hora</option>
+            <option value="12:00">12:00</option>            <option value="12:30">12:30</option>            <option value="13:00">13:00</option>
+            <option value="13:30">13:30</option>            <option value="14:00">14:00</option>            <option value="14:30">14:30</option>
+            <option value="15:00">15:00</option>            <option value="15:30">15:30</option>            <option value="16:00">16:00</option>
+            <option value="16:30">16:30</option>            <option value="17:00">17:00</option>            <option value="17:30">17:30</option>
+            <option value="18:00">18:00</option>            <option value="18:30">18:30</option>            <option value="19:00">19:00</option>
+            <option value="19:30">19:30</option>            <option value="20:00">20:00</option>            <option value="20:30">20:30</option>
+            <option value="21:00">21:00</option>            <option value="21:30">21:30</option>            <option value="22:00">22:00</option>
+            <option value="22:30">22:30</option>            <option value="23:00">23:00</option>            <option value="23:30">23:30</option>
+        </select>
+    <label for="terminos"><a href="terminos.html">Acepto todos los términos y condiciones</a></label>
+        <input type="checkbox" id="terminos" name="terminos" value="aceptado" required>
 
-        <label for="promo">Código promoción :</label>
-        <input type="text" id="promo" name="promo"  placeholder="PROMO2026" disabled>  
-
-        <label for="restaurante">Restaurante (solo lectura) :</label>
-        <input type="text" id="restaurante" placeholder="Restaurante Mil Delicias" disabled readonly>
-            <label><a href="terminos.html">Acepto todos los términos y condiciones</a></label>
-            <input type="checkbox" id="suscripcion" name="suscripcion" value="newsletter">
-       <input type="image" src="..\img\botón_formulario.png" alt="Enviar formulario">
-    </select>
+        <button type="submit" class="btn-enviar">Enviar</button>
     </form>
     </div>
 </body>

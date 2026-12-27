@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Barra de navegación superior */
+#cabecera {
+    background-color: #0b0b0b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.marca img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    background-color: #f4e8c1;
+}
+
+.marca h1 {
+    color: #f4e8c1;
+    font-family: 'Georgia', serif;
+    font-size: 1.6rem;
+}
+
+#cabecera ul {
+    list-style: none;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+#cabecera ul li a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f4e8c1;
+    color: #2c1e16;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 10px 16px;
+    border-radius: 5px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#cabecera ul li a:hover,
+#cabecera ul li a.activo {
+    background-color: #c5a86a;
+    color: #ffffff;
+}
+
+/* Fondo general con velo oscuro */
+.fondo-menu {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+    background:
+        linear-gradient(rgba(10, 10, 10, 0.52), rgba(10, 10, 10, 0.62)),
+        url('../img/imagen1.png') center / cover no-repeat fixed;
+}
+
+/* Tarjeta principal oscura con borde dorado */
+.tarjeta-menu {
+    width: 100%;
+    max-width: 1200px;
+    padding: 36px 32px;
+    border-radius: 14px;
+    background-color: rgba(18, 15, 12, 0.88);
+    border: 1px solid #c5a86a;
+    backdrop-filter: blur(6px);
+    color: #f8f5ec;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta-menu h2 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    font-size: 2.2rem;
+    color: #f4e8c1;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #d6cfc2;
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+}
+
+/* Filtros / enlaces rápidos de categoría */
+.filtros-menu {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.btn-filtro {
+    text-decoration: none;
+    color: #f4e8c1;
+    border: 1px solid rgba(197, 168, 106, 0.55);
+    background-color: rgba(255, 255, 255, 0.04);
+    padding: 8px 18px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-filtro:hover,
+.btn-filtro.activo {
+    background-color: #c5a86a;
+    color: #1c1612;
+}
+
+/* Cuadrícula de 3 columnas */
+.grid-categorias {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+@media (max-width: 960px) {
+    .grid-categorias {
+        grid-template-columns: 1fr;
+    }
+
+    #cabecera {
+        padding: 15px 20px;
+    }
+
+    .tarjeta-menu {
+        padding: 24px 18px;
+    }
+}
+
+.columna-categoria h3 {
+    font-family: 'Georgia', serif;
+    color: #d4b46a;
+    font-size: 1.05rem;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid rgba(212, 180, 106, 0.3);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+}
+
+/* Platos */
+.plato {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.plato img {
+    width: 68px;
+    height: 68px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid rgba(244, 232, 193, 0.25);
+    flex-shrink: 0;
+}
+
+.info-plato {
+    flex: 1;
+}
+
+.cabecera-plato {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 3px;
+}
+
+.cabecera-plato h4 {
+    font-size: 0.95rem;
+    color: #ffffff;
+}
+
+.precio {
+    font-weight: bold;
+    color: #f4e8c1;
+    white-space: nowrap;
+    font-size: 0.95rem;
+}
+
+.etiqueta {
+    display: inline-block;
+    font-size: 0.78rem;
+    color: #c5a86a;
+    margin-bottom: 3px;
+}
+
+.info-plato p {
+    font-size: 0.84rem;
+    line-height: 1.4;
+    color: #cfc7b8;
+}
+
+/* Nota y botón inferior */
+.nota-alergenos {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #cfc7b8;
+    margin-top: 20px;
+}
+
+.pie-menu {
+    text-align: center;
+    margin-top: 22px;
+}
+
+.btn-reserva {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #f4e8c1;
+    color: #1c1612;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 12px 26px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-reserva:hover {
+    background-color: #c5a86a;
+    color: #ffffff;
+}
+```[cite: 4, 19, 24]
